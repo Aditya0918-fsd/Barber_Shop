@@ -1,0 +1,10 @@
+{
+  "builds": [{
+    "src": "gentleman_barber/wsgi.py",
+    "use": "@vercel/python"
+  }],
+  "routes": [{
+    "src": "/(.*)",
+    "dest": "gentleman_barber/wsgi.py"
+  }]
+}
